@@ -10,7 +10,7 @@ The repository is organized by categories to facilitate navigation:
 - **[Pandas vs Polars](./Benchmarks/Pandas%20vs%20Polars.ipynb)**: A comprehensive comparison between Pandas and Polars, analyzing execution times and memory efficiency across various data operations.
 
 ### 📚 Tutoriales
-- **[Polars para Data Wrangling & Tidying](./polars_tutorial_linkedin/)**: Guía didáctica en español sobre cómo usar Polars con el dataset de Iris, ideal para principiantes y posts de LinkedIn.
+- **[Polars para Data Wrangling & Tidying](./polars_tutorial_linkedin/)**: Guía didáctica en español sobre cómo usar Polars con el dataset de Iris.
 
 ## 🛠️ Requirements
 
